@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luizalbertossouza-beep.github.io/ultima-hora-presentes/sitemap.xml
